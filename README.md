@@ -62,3 +62,15 @@ Abdul Musawar
 
 ## License
 This project is available for educational and learning purposes.
+
+## Circuit Diagram
+
+### Circuit 1 – Momentary & Toggle LED Control
+
+![Circuit 1](circuit%201.PNG)
+
+## Simulation Diagram
+
+### Simulation – Momentary & Toggle LED Control
+
+![Simulation 1](simulation%201.PNG)
