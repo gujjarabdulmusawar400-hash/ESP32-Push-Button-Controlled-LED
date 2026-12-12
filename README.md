@@ -67,9 +67,6 @@ This project is available for educational and learning purposes.
 
 ### Circuit 1 – Momentary & Toggle LED Control
 
-## Wokwi Simulation
-[Open Project in Wokwi]([https://wokwi.com/](https://wokwi.com/projects/482775483127514113)
-
 ![Circuit 1](circuit%201.PNG)
 
 ## Simulation Diagram
